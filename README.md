@@ -37,3 +37,9 @@ This application is an educational cybersecurity tool and cannot guarantee email
 
 ## Author
 Conrado Buttgenbach
+
+## Live Demo
+
+[Launch Phishing Detection Assistant](https://conrado-phising-detection.streamlit.app)
+
+Try the application online to analyze suspicious emails and identify potential phishing indicators0
